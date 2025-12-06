@@ -1,0 +1,8 @@
+body { font-family: system-ui, Arial; background:#f4f6f8; margin:0; color:#111;}
+.wrap { max-width:900px; margin:30px auto; padding:20px; }
+.card { background:#fff; padding:16px; border-radius:8px; box-shadow:0 4px 14px rgba(13,18,30,0.06); margin-bottom:18px;}
+.row { display:flex; gap:8px; align-items:center; margin-top:8px; }
+input, select { padding:8px 10px; border-radius:6px; border:1px solid #ddd; }
+button { padding:8px 12px; border-radius:6px; border:0; background:#2563eb; color:#fff; cursor:pointer; }
+.item, .rental { padding:8px 10px; border-bottom:1px solid #eee; display:flex; justify-content:space-between; align-items:center;}
+.small { font-size:13px; color:#666; }

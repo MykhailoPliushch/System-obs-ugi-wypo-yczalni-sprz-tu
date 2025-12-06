@@ -1,0 +1,44 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Rental App</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="wrap">
+    <h1>Rental Equipment Manager</h1>
+
+    <section class="card">
+      <h2>Items</h2>
+      <div id="items-list"></div>
+      <div class="row">
+        <input id="item-name" placeholder="Item name" />
+        <input id="item-total" type="number" placeholder="Total qty" min="1" />
+        <button id="create-item">Create Item</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Rent an item</h2>
+      <div class="row">
+        <select id="rent-item"></select>
+        <input id="rent-user" placeholder="Your name" />
+        <input id="rent-qty" type="number" value="1" min="1" />
+      </div>
+      <div class="row">
+        <label>From <input id="rent-start" type="datetime-local" /></label>
+        <label>To <input id="rent-end" type="datetime-local" /></label>
+      </div>
+      <button id="do-rent">Rent</button>
+    </section>
+
+    <section class="card">
+      <h2>Active rentals</h2>
+      <div id="rentals-list"></div>
+    </section>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
